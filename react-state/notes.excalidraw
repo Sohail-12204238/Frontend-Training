@@ -1,0 +1,51 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "hr1IcF1PsBRGbZrpXXAw1",
+      "type": "text",
+      "x": 314.8800964355469,
+      "y": 134.40000915527344,
+      "width": 781.87939453125,
+      "height": 425,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a0",
+      "roundness": null,
+      "seed": 1982254223,
+      "version": 602,
+      "versionNonce": 362422607,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1776417529183,
+      "link": null,
+      "locked": false,
+      "text": "State:\nstate is normal JS object\nwhich is responsible to hold data,\nand update it according to changes\n\nfunctional based components are stateless component\n\nif we want to make functional based component\nas statefull component we need to use hook -> useState()\n\nuseState()\nuseState is react hook which returns 1 array who contains 2 elements inside it..\n1 is state, another is updater function to update that state also useState is \naccepting 1 initial value\n\nsyntax:\n[state,useState] =useState()",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "State:\nstate is normal JS object\nwhich is responsible to hold data,\nand update it according to changes\n\nfunctional based components are stateless component\n\nif we want to make functional based component\nas statefull component we need to use hook -> useState()\n\nuseState()\nuseState is react hook which returns 1 array who contains 2 elements inside it..\n1 is state, another is updater function to update that state also useState is \naccepting 1 initial value\n\nsyntax:\n[state,useState] =useState()",
+      "autoResize": true,
+      "lineHeight": 1.25
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}
